@@ -105,3 +105,42 @@ FONT_CANDIDATES = [
 ]
 FONT_PATH = next((p for p in FONT_CANDIDATES if os.path.exists(p)), "arial.ttf")
 FALLBACK_FONT_PATH = FONT_PATH
+
+
+# ---------------------------------------------------------------------------
+# Publishing, branding & upload configuration
+# ---------------------------------------------------------------------------
+VIDEO_FILE_PREFIX = "dionysian"
+BRAND_NAME = "Friedrich Nietzsche"
+NARRATOR_PERSONA = (
+    "Friedrich Nietzsche's intellectual heir and the voice of 'The Dionysian Abyss'. "
+    "Poetic, aphoristic, aristocratic narration in the cadence of Nietzsche: daring, paradoxical, "
+    "and relentlessly honest about human weakness and human greatness."
+)
+ABOUT_TEXT = (
+    "The Dionysian Abyss is a documentary channel devoted to Friedrich Nietzsche's philosophy of power, "
+    "morality, resentment, nihilism, and self-overcoming — and to the darker truths of human nature "
+    "that polite society prefers not to name."
+)
+SIGNATURE_QUOTE = "He who has a why to live can bear almost any how."
+SIGNATURE_AUTHOR = "Friedrich Nietzsche"
+RECOMMENDED_RESOURCES = [
+    "Thus Spoke Zarathustra (1883-85)",
+    "Beyond Good and Evil (1886)",
+    "On the Genealogy of Morality (1887)",
+    "The Gay Science (1882)",
+    "Twilight of the Idols (1889)",
+    "Ecce Homo (1888)",
+]
+HASHTAGS = "#Nietzsche #Philosophy #Existentialism #WillToPower"
+YOUTUBE_TAGS = [
+    "Friedrich Nietzsche", "Nietzsche", "Philosophy", "Existentialism", "Will to Power",
+    "Nihilism", "Amor Fati", "Eternal Return", "Master Slave Morality", "Overman",
+    "Human Nature", "The Dionysian Abyss",
+]
+YOUTUBE_CHANNEL_ID = "UCA5n1k1N5JL5WNEIbMOlQKw"
+YOUTUBE_PLAYLIST_TITLE = "The Dionysian Abyss | Full Episodes"
+YOUTUBE_CATEGORY_ID = "27"
+YOUTUBE_UPLOAD_DAYS = list(range(7))
+ENABLE_KEN_BURNS = True
+THUMBNAIL_CENTER_X = 1355
