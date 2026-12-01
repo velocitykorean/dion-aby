@@ -533,6 +533,22 @@ const PODCAST_HISTORY = [
     "metadata_file": "metadata_ep9_20261129_213859.json",
     "channel": "THE DIONYSIAN ABYSS",
     "handle": "@TheDionysianAbyss"
+  },
+  {
+    "episode": 10,
+    "topic": "Nietzsche on Truth: Why We Need Lies to Live",
+    "dialogue_hash": "fd6dc69245b437e853927e5c7560db62eeee200641ed84f5b1b02c4afd63927b",
+    "date": "2026-12-01T05:11:46.788856",
+    "duration_sec": 475.56,
+    "duration_min": 7.93,
+    "video_file": "dionysian_ep10_20261201_045620.mp4",
+    "thumbnail_file": "thumb_ep10_20261201_045620.jpg",
+    "metadata_file": "metadata_ep10_20261201_045620.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/8mu9BRUoRrU"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
