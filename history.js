@@ -565,6 +565,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/zqBNOTkZYUk"
+  },
+  {
+    "episode": 12,
+    "topic": "Nietzsche on the Ascetic Ideal: Self-Mastery or Sublime Fraud?",
+    "dialogue_hash": "8882b48c0ba17245f6853158a026626f6ccb51da53849e28691126d318a339d6",
+    "date": "2026-12-03T17:10:47.637577",
+    "duration_sec": 502.29,
+    "duration_min": 8.37,
+    "video_file": "dionysian_ep12_20261203_165042.mp4",
+    "thumbnail_file": "thumb_ep12_20261203_165042.jpg",
+    "metadata_file": "metadata_ep12_20261203_165042.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/fPltLj99mgQ"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
