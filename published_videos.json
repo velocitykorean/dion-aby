@@ -580,5 +580,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/fPltLj99mgQ"
+  },
+  {
+    "episode": 13,
+    "topic": "Nietzsche and the Misuse of History: Monumental vs Critical",
+    "dialogue_hash": "2c5f8b1f2dccb77d3646df2eb96400710f11f95fd73ec7181470cc1339fd70d9",
+    "date": "2026-12-04T22:28:17.468260",
+    "duration_sec": 473.87,
+    "duration_min": 7.9,
+    "video_file": "dionysian_ep13_20261204_220904.mp4",
+    "thumbnail_file": "thumb_ep13_20261204_220904.jpg",
+    "metadata_file": "metadata_ep13_20261204_220904.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/OU3ckDzBsI8"
   }
 ]
