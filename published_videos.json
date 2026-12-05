@@ -596,5 +596,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/OU3ckDzBsI8"
+  },
+  {
+    "episode": 14,
+    "topic": "Nietzsche on Friendship: High Art of Honest Mutuality",
+    "dialogue_hash": "e607434157a4f0e7f756d061ed1bf5683c380821ed6b3c675faaab90cf46377a",
+    "date": "2026-12-05T22:11:56.070814",
+    "duration_sec": 486.09,
+    "duration_min": 8.1,
+    "video_file": "dionysian_ep14_20261205_215918.mp4",
+    "thumbnail_file": "thumb_ep14_20261205_215918.jpg",
+    "metadata_file": "metadata_ep14_20261205_215918.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/VXSgkw1a_Dk"
   }
 ]
