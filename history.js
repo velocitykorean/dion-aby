@@ -613,6 +613,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/VXSgkw1a_Dk"
+  },
+  {
+    "episode": 15,
+    "topic": "Nietzsche on Freedom: Why Morality Chains the Creator",
+    "dialogue_hash": "acadf4b94a9cae4a385fbbfae9b3bdecffed05301cb6f3c6b2cddc972efe0338",
+    "date": "2026-12-06T22:21:20.027382",
+    "duration_sec": 478.47,
+    "duration_min": 7.97,
+    "video_file": "dionysian_ep15_20261206_220216.mp4",
+    "thumbnail_file": "thumb_ep15_20261206_220216.jpg",
+    "metadata_file": "metadata_ep15_20261206_220216.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/oPkgJn1x1VE"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
