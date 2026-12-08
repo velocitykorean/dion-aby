@@ -628,5 +628,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/oPkgJn1x1VE"
+  },
+  {
+    "episode": 16,
+    "topic": "Nietzsche and the Morality of Habit: Second Nature",
+    "dialogue_hash": "63e75982883e0728a6c584ac99cbf144a908f6971313aa749befe996fdbfe7e0",
+    "date": "2026-12-08T03:57:54.999985",
+    "duration_sec": 498.18,
+    "duration_min": 8.3,
+    "video_file": "dionysian_ep16_20261208_034541.mp4",
+    "thumbnail_file": "thumb_ep16_20261208_034541.jpg",
+    "metadata_file": "metadata_ep16_20261208_034541.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/af_0zwBm7iE"
   }
 ]
