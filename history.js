@@ -645,6 +645,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/af_0zwBm7iE"
+  },
+  {
+    "episode": 17,
+    "topic": "Nietzsche on Slavery, Mastery, and Self-Command",
+    "dialogue_hash": "88de5a874da121d0b0ea3e2e699cb0d39b5ae7e2fc5d8641ae79b786cb3b5c76",
+    "date": "2026-12-09T01:12:26.837226",
+    "duration_sec": 466.76,
+    "duration_min": 7.78,
+    "video_file": "dionysian_ep17_20261209_005734.mp4",
+    "thumbnail_file": "thumb_ep17_20261209_005734.jpg",
+    "metadata_file": "metadata_ep17_20261209_005734.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/vJ3a8DvpNvc"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
