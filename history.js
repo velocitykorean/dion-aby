@@ -661,6 +661,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/vJ3a8DvpNvc"
+  },
+  {
+    "episode": 18,
+    "topic": "Nietzsche on Moral Luck: Praise Without Desert",
+    "dialogue_hash": "4df10f2cc2f7f69cbbb08fd3bfcf2d34bab44db7ce93249e5c3cf1bc52b0e547",
+    "date": "2026-12-10T05:26:15.401918",
+    "duration_sec": 494.95,
+    "duration_min": 8.25,
+    "video_file": "dionysian_ep18_20261210_051304.mp4",
+    "thumbnail_file": "thumb_ep18_20261210_051304.jpg",
+    "metadata_file": "metadata_ep18_20261210_051304.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/n_UWg0F835s"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
