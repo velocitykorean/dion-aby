@@ -676,5 +676,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/n_UWg0F835s"
+  },
+  {
+    "episode": 19,
+    "topic": "Nietzsche and the Idea of Eternal Peace",
+    "dialogue_hash": "7d2858815786055930d201a23ceb202bc26b90293d554badcfc7f39b520ca0e3",
+    "date": "2026-12-11T07:35:41.174779",
+    "duration_sec": 474.86,
+    "duration_min": 7.91,
+    "video_file": "dionysian_ep19_20261211_071634.mp4",
+    "thumbnail_file": "thumb_ep19_20261211_071634.jpg",
+    "metadata_file": "metadata_ep19_20261211_071634.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/4oEpqX7KsrQ"
   }
 ]
