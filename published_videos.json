@@ -692,5 +692,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/4oEpqX7KsrQ"
+  },
+  {
+    "episode": 20,
+    "topic": "Nietzsche on Stages of Culture: From Art to Decay",
+    "dialogue_hash": "046c62ca3d423335990e6125db62121bf65766571fb3402111042646bccd8b37",
+    "date": "2026-12-12T07:33:06.395904",
+    "duration_sec": 492.3,
+    "duration_min": 8.2,
+    "video_file": "dionysian_ep20_20261212_071234.mp4",
+    "thumbnail_file": "thumb_ep20_20261212_071234.jpg",
+    "metadata_file": "metadata_ep20_20261212_071234.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/hLr0fTE0NHg"
   }
 ]
