@@ -708,5 +708,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/hLr0fTE0NHg"
+  },
+  {
+    "episode": 21,
+    "topic": "Nietzsche on the Genealogy of Punishment and Guilt",
+    "dialogue_hash": "66901a6e8e7f33dd3294e24f43f9561b19ccab0f6cd1bc36ceee91fbb0b7623b",
+    "date": "2026-12-13T06:05:09.110240",
+    "duration_sec": 466.01,
+    "duration_min": 7.77,
+    "video_file": "dionysian_ep21_20261213_054340.mp4",
+    "thumbnail_file": "thumb_ep21_20261213_054340.jpg",
+    "metadata_file": "metadata_ep21_20261213_054340.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/reuvik1ahs0"
   }
 ]
