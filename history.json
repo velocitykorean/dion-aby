@@ -724,5 +724,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/reuvik1ahs0"
+  },
+  {
+    "episode": 22,
+    "topic": "Nietzsche’s Critique of Sympathy: Virtue as Social Instrument",
+    "dialogue_hash": "e352eb61cc52db0c76c9a73901c056cb422c6809c4e61b843a0dba135314a578",
+    "date": "2026-12-14T05:37:56.800265",
+    "duration_sec": 500.18,
+    "duration_min": 8.34,
+    "video_file": "dionysian_ep22_20261214_051732.mp4",
+    "thumbnail_file": "thumb_ep22_20261214_051732.jpg",
+    "metadata_file": "metadata_ep22_20261214_051732.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/Ijn-_tP6Ii4"
   }
 ]
