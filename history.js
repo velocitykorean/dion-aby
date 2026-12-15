@@ -741,6 +741,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/Ijn-_tP6Ii4"
+  },
+  {
+    "episode": 23,
+    "topic": "Nietzsche on the Uses and Dangers of Idols",
+    "dialogue_hash": "515ce7217801f361ffac7267dd94111fcd310179eacd19ebe1696d381bc441b4",
+    "date": "2026-12-15T11:52:07.312474",
+    "duration_sec": 496.63,
+    "duration_min": 8.28,
+    "video_file": "dionysian_ep23_20261215_113902.mp4",
+    "thumbnail_file": "thumb_ep23_20261215_113902.jpg",
+    "metadata_file": "metadata_ep23_20261215_113902.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/YW2mIbMzivQ"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
