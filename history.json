@@ -772,5 +772,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/dgApFZes95k"
+  },
+  {
+    "episode": 25,
+    "topic": "Nietzsche’s Revaluation of Virtue: From Goodness to Greatness",
+    "dialogue_hash": "29f0d32e5deaa64e11fe7a50c6d91cb8b2a9857392a2606269655e9eae6b433f",
+    "date": "2026-12-16T22:43:53.837731",
+    "duration_sec": 496.83,
+    "duration_min": 8.28,
+    "video_file": "dionysian_ep25_20261216_221851.mp4",
+    "thumbnail_file": "thumb_ep25_20261216_221851.jpg",
+    "metadata_file": "metadata_ep25_20261216_221851.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/4YEIN5KGtyA"
   }
 ]
