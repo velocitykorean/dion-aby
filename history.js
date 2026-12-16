@@ -757,6 +757,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/YW2mIbMzivQ"
+  },
+  {
+    "episode": 24,
+    "topic": "Nietzsche on the Politics of Taste: Why We Obey",
+    "dialogue_hash": "a5911f1ccb1c8fd53af88c75bfe0aac6a5f522f4df6d2edcb6419363c42bd77d",
+    "date": "2026-12-16T07:19:39.950386",
+    "duration_sec": 466.13,
+    "duration_min": 7.77,
+    "video_file": "dionysian_ep24_20261216_070818.mp4",
+    "thumbnail_file": "thumb_ep24_20261216_070818.jpg",
+    "metadata_file": "metadata_ep24_20261216_070818.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/dgApFZes95k"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
