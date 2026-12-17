@@ -788,5 +788,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/4YEIN5KGtyA"
+  },
+  {
+    "episode": 26,
+    "topic": "Nietzsche on Herd Morality and the Fear of Isolation",
+    "dialogue_hash": "3756e92c75db8d604b58316a0fcd9a76909ec3936002b06d540cc9bcdaf42b89",
+    "date": "2026-12-17T19:39:23.453255",
+    "duration_sec": 479.86,
+    "duration_min": 8.0,
+    "video_file": "dionysian_ep26_20261217_191442.mp4",
+    "thumbnail_file": "thumb_ep26_20261217_191442.jpg",
+    "metadata_file": "metadata_ep26_20261217_191442.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/PNb4K67mm4E"
   }
 ]
