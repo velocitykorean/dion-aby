@@ -805,6 +805,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/PNb4K67mm4E"
+  },
+  {
+    "episode": 27,
+    "topic": "Nietzsche on Eternal Truth vs the Art of Interpretation",
+    "dialogue_hash": "6c3379127e68249ad724aef025c91237690b864acc46ec6b653044851b79bec7",
+    "date": "2026-12-18T19:24:54.897178",
+    "duration_sec": 477.01,
+    "duration_min": 7.95,
+    "video_file": "dionysian_ep27_20261218_191256.mp4",
+    "thumbnail_file": "thumb_ep27_20261218_191256.jpg",
+    "metadata_file": "metadata_ep27_20261218_191256.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/MqR9O9cRySU"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
