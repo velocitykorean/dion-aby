@@ -821,6 +821,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/MqR9O9cRySU"
+  },
+  {
+    "episode": 28,
+    "topic": "Nietzsche on Becoming: The Sense of Formlessness",
+    "dialogue_hash": "6aefa86480daaf8fb1a833f13fa5c2e674cca1a1acfdcfc9b7e552f9540d32e4",
+    "date": "2026-12-19T19:03:13.217369",
+    "duration_sec": 498.01,
+    "duration_min": 8.3,
+    "video_file": "dionysian_ep28_20261219_184315.mp4",
+    "thumbnail_file": "thumb_ep28_20261219_184315.jpg",
+    "metadata_file": "metadata_ep28_20261219_184315.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/VIL401DKbVA"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
