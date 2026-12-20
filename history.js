@@ -837,6 +837,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/VIL401DKbVA"
+  },
+  {
+    "episode": 29,
+    "topic": "Nietzsche on the Problem of Nihilism in Habits",
+    "dialogue_hash": "4405e83520cce7fd7862450b573dc14cf5dd23d610945840bb2de375bc298306",
+    "date": "2026-12-20T18:59:42.245650",
+    "duration_sec": 503.81,
+    "duration_min": 8.4,
+    "video_file": "dionysian_ep29_20261220_184529.mp4",
+    "thumbnail_file": "thumb_ep29_20261220_184529.jpg",
+    "metadata_file": "metadata_ep29_20261220_184529.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/byHEr-hkygs"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
