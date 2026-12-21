@@ -853,6 +853,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/byHEr-hkygs"
+  },
+  {
+    "episode": 30,
+    "topic": "Nietzsche on Language: How Grammar Falsifies Being",
+    "dialogue_hash": "cf0eea69b538d830f2325cb33e3a3aaec0bc788c964101890daecd56a94d99ff",
+    "date": "2026-12-21T22:24:47.821868",
+    "duration_sec": 472.9,
+    "duration_min": 7.88,
+    "video_file": "dionysian_ep30_20261221_221230.mp4",
+    "thumbnail_file": "thumb_ep30_20261221_221230.jpg",
+    "metadata_file": "metadata_ep30_20261221_221230.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/s9gXFwXisOY"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
