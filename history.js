@@ -869,6 +869,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/s9gXFwXisOY"
+  },
+  {
+    "episode": 31,
+    "topic": "Nietzsche on the Gift: Charity as Social Sedation",
+    "dialogue_hash": "336029bc0f633c148629ffe654e43467b4d4bf018e56269e92516a05a2434c66",
+    "date": "2026-12-22T20:47:06.865287",
+    "duration_sec": 475.87,
+    "duration_min": 7.93,
+    "video_file": "dionysian_ep31_20261222_203037.mp4",
+    "thumbnail_file": "thumb_ep31_20261222_203037.jpg",
+    "metadata_file": "metadata_ep31_20261222_203037.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/uHyxj2DGrlE"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
