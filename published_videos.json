@@ -884,5 +884,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/uHyxj2DGrlE"
+  },
+  {
+    "episode": 32,
+    "topic": "Nietzsche on Asceticism for Scientists: The Discipline of Doubt",
+    "dialogue_hash": "9f29f307e1461020baa37e043417373b23b2b36fd8ae8e50561d769e811e9a0b",
+    "date": "2026-12-23T20:29:59.601265",
+    "duration_sec": 476.53,
+    "duration_min": 7.94,
+    "video_file": "dionysian_ep32_20261223_200837.mp4",
+    "thumbnail_file": "thumb_ep32_20261223_200837.jpg",
+    "metadata_file": "metadata_ep32_20261223_200837.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/-gmkZjwFW7M"
   }
 ]
