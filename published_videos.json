@@ -900,5 +900,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/-gmkZjwFW7M"
+  },
+  {
+    "episode": 33,
+    "topic": "Nietzsche on Truthfulness: Honesty as a Form of Power",
+    "dialogue_hash": "b0d5155ff62818ac33d7a159da7a028bf192d8ed7c6612eda9d796b2336e4dcf",
+    "date": "2026-12-24T20:23:27.621766",
+    "duration_sec": 480.38,
+    "duration_min": 8.01,
+    "video_file": "dionysian_ep33_20261224_201137.mp4",
+    "thumbnail_file": "thumb_ep33_20261224_201137.jpg",
+    "metadata_file": "metadata_ep33_20261224_201137.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/evSPkKZ_nvY"
   }
 ]
