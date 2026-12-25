@@ -916,5 +916,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/evSPkKZ_nvY"
+  },
+  {
+    "episode": 34,
+    "topic": "Nietzsche on Dreams, Illusions, and the Want-to-Interpret",
+    "dialogue_hash": "a9e46cf7fc003c4f88235b7bf1fb1f143af32ac904ca7afa4c698ca5a90f5bae",
+    "date": "2026-12-25T20:26:28.738037",
+    "duration_sec": 488.5,
+    "duration_min": 8.14,
+    "video_file": "dionysian_ep34_20261225_200351.mp4",
+    "thumbnail_file": "thumb_ep34_20261225_200351.jpg",
+    "metadata_file": "metadata_ep34_20261225_200351.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/YwFnesq8e3E"
   }
 ]
