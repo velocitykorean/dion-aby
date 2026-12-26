@@ -933,6 +933,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/YwFnesq8e3E"
+  },
+  {
+    "episode": 35,
+    "topic": "Nietzsche’s Critique of Socratic Rationality and Dialectic",
+    "dialogue_hash": "6706d0b14f87674ab98cac88003ceb6eeeb19927e6bdae91e4f0a978ecc0f9a4",
+    "date": "2026-12-26T19:18:30.918481",
+    "duration_sec": 490.14,
+    "duration_min": 8.17,
+    "video_file": "dionysian_ep35_20261226_190254.mp4",
+    "thumbnail_file": "thumb_ep35_20261226_190254.jpg",
+    "metadata_file": "metadata_ep35_20261226_190254.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/BCAYx-ZGrMQ"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
