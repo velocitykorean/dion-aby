@@ -949,6 +949,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/BCAYx-ZGrMQ"
+  },
+  {
+    "episode": 36,
+    "topic": "Nietzsche’s View of Compassion: Pity as a Drug",
+    "dialogue_hash": "0e83bc58133989b463528e61b4e61a62b0bb2c103c8a4d4eb8b1b869a8d3be8d",
+    "date": "2026-12-27T19:22:31.253117",
+    "duration_sec": 477.12,
+    "duration_min": 7.95,
+    "video_file": "dionysian_ep36_20261227_190326.mp4",
+    "thumbnail_file": "thumb_ep36_20261227_190326.jpg",
+    "metadata_file": "metadata_ep36_20261227_190326.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/k4y1kps_lmM"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
