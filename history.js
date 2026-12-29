@@ -965,6 +965,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/k4y1kps_lmM"
+  },
+  {
+    "episode": 37,
+    "topic": "Nietzsche and the Art of Reading a Philosopher’s Soul",
+    "dialogue_hash": "ae6dc09cae97e4378c6630e3abd92c605abe3a76f6e91b19750f8fb97f6b192d",
+    "date": "2026-12-29T00:17:52.223156",
+    "duration_sec": 466.32,
+    "duration_min": 7.77,
+    "video_file": "dionysian_ep37_20261228_235611.mp4",
+    "thumbnail_file": "thumb_ep37_20261228_235611.jpg",
+    "metadata_file": "metadata_ep37_20261228_235611.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/kLj71ri7eLQ"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
