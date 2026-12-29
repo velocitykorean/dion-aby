@@ -981,6 +981,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/kLj71ri7eLQ"
+  },
+  {
+    "episode": 38,
+    "topic": "Nietzsche on Custom, Law, and Why We Internalize Fear",
+    "dialogue_hash": "deba1f6ac4855028b0dd7b3bb8595429133dd6d009c98df32ceb881b082d1cab",
+    "date": "2026-12-29T21:44:21.912214",
+    "duration_sec": 482.58,
+    "duration_min": 8.04,
+    "video_file": "dionysian_ep38_20261229_212857.mp4",
+    "thumbnail_file": "thumb_ep38_20261229_212857.jpg",
+    "metadata_file": "metadata_ep38_20261229_212857.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/sYUloYzATlw"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
