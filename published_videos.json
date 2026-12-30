@@ -996,5 +996,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/sYUloYzATlw"
+  },
+  {
+    "episode": 39,
+    "topic": "Nietzsche on Education: Discipline, Selection, and Breeding Taste",
+    "dialogue_hash": "d878691f14c1a6d382b279325819461bd061bbb666a1be690f7256bb640da02e",
+    "date": "2026-12-30T21:15:44.211225",
+    "duration_sec": 501.62,
+    "duration_min": 8.36,
+    "video_file": "dionysian_ep39_20261230_205232.mp4",
+    "thumbnail_file": "thumb_ep39_20261230_205232.jpg",
+    "metadata_file": "metadata_ep39_20261230_205232.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/V3qe59mq3Wc"
   }
 ]
