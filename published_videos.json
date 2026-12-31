@@ -1012,5 +1012,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/V3qe59mq3Wc"
+  },
+  {
+    "episode": 40,
+    "topic": "Nietzsche on Eternal Recurrence as Experimental Thought",
+    "dialogue_hash": "bae9882b9d97ea7957803f0d54811ac3d18b41a99d525890ef955645b05a8730",
+    "date": "2026-12-31T21:28:35.312487",
+    "duration_sec": 479.01,
+    "duration_min": 7.98,
+    "video_file": "dionysian_ep40_20261231_210622.mp4",
+    "thumbnail_file": "thumb_ep40_20261231_210622.jpg",
+    "metadata_file": "metadata_ep40_20261231_210622.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/xd3ol0yjajg"
   }
 ]
