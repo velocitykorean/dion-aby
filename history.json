@@ -1028,5 +1028,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/xd3ol0yjajg"
+  },
+  {
+    "episode": 41,
+    "topic": "Nietzsche on How Geniuses and Cultures Disagree Productively",
+    "dialogue_hash": "b3e400b511c9c60f455079d702d08bbd75fe49fa0d943df973dc58d8041a1866",
+    "date": "2027-01-01T21:50:05.470718",
+    "duration_sec": 508.85,
+    "duration_min": 8.48,
+    "video_file": "dionysian_ep41_20270101_212702.mp4",
+    "thumbnail_file": "thumb_ep41_20270101_212702.jpg",
+    "metadata_file": "metadata_ep41_20270101_212702.json",
+    "channel": "THE DIONYSIAN ABYSS",
+    "handle": "@TheDionysianAbyss",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/tJImG3eGaho"
   }
 ]
